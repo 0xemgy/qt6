@@ -1,0 +1,209 @@
+SPDXVersion: SPDX-2.3
+DataLicense: CC0-1.0
+SPDXID: SPDXRef-DOCUMENT
+DocumentName: qtwebchannel-6.12.1
+DocumentNamespace: https://qt.io/spdxdocs/qtwebchannel-6.12.1-host-windows-amd64-target-windows-mingw-amd64-9677cb75-8e64-5228-b0d5-c4f02f97993a
+Creator: Organization: TheQtCompany
+Creator: Tool: Qt Build System
+CreatorComment: <text>This SPDX document was created from CMake 3.29.0, using the qt
+build system from https://code.qt.io/cgit/qt/qtbase.git/tree/cmake/QtPublicSbomHelpers.cmake</text>
+Created: 2026-12-24T14:22:21Z
+ExternalDocumentRef: DocumentRef-qtbase-6e457b2c7c54 https://qt.io/spdxdocs/qtbase-6.12.1-host-windows-amd64-target-windows-mingw-amd64-a7d2047d-73d6-5720-b9ab-41fba3fc1048 SHA1: e9c031cccf9de977d3a24536f6785c758f4ae3f1
+
+PackageName: qtwebchannel
+SPDXID: SPDXRef-Package-qtwebchannel-fd025165a0a2
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtwebchannel:6.12.1:*:*:*:*:*:*:*
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtwebchannel@6.12.1
+PackageVersion: 6.12.1
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtwebchannel@6.12.1
+PackageSupplier: Organization: TheQtCompany
+PackageDownloadLocation: git://code.qt.io/qt/qtwebchannel.git
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: Copyright (C) The Qt Company Ltd. and other contributors.
+PackageHomePage: https://qt.io
+PackageComment: <text>Built by CMake 3.29.0 with Release configuration for Windows (AMD64)
+qtwebchannel was configured with:
+    qt-configure-module <sources>/qtwebchannel
+</text>
+FilesAnalyzed: false
+BuiltDate: 2026-12-24T14:22:21Z
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-Package-qtwebchannel-fd025165a0a2
+Relationship: SPDXRef-Package-qtwebchannel-system-build-tool-CMake-fd025165a0a2 BUILD_DEPENDENCY_OF SPDXRef-Package-qtwebchannel-fd025165a0a2
+RelationshipComment: <text>SPDXRef-Package-qtwebchannel-fd025165a0a2 is built using CMake version 3.29.0</text>
+Relationship: SPDXRef-Package-qtwebchannel-system-build-tool-CMake-generator-Ninja-fd025165a0a2 BUILD_DEPENDENCY_OF SPDXRef-Package-qtwebchannel-fd025165a0a2
+RelationshipComment: <text>SPDXRef-Package-qtwebchannel-fd025165a0a2 is built using generator CMAKE_GENERATOR: 'Ninja' and CMAKE_MAKE_PROGRAM: 'ninja.exe' version '1.11.1'</text>
+Relationship: SPDXRef-Package-qtwebchannel-system-build-tool-Compiler-GNU-fd025165a0a2 BUILD_DEPENDENCY_OF SPDXRef-Package-qtwebchannel-fd025165a0a2
+RelationshipComment: <text>SPDXRef-Package-qtwebchannel-fd025165a0a2 is built by compiler: 'GNU' version: '15.2.0' frontend variant: 'GNU'</text>
+Relationship: SPDXRef-Package-qtwebchannel-system-build-tool-Linker-fd025165a0a2 BUILD_DEPENDENCY_OF SPDXRef-Package-qtwebchannel-fd025165a0a2
+RelationshipComment: <text>SPDXRef-Package-qtwebchannel-fd025165a0a2 is built by linker '' version '' frontend variant: ''</text>
+
+PackageName: WebChannel
+SPDXID: SPDXRef-Package-qtwebchannel-qt-module-WebChannel-fd025165a0a2
+PackageDownloadLocation: git://code.qt.io/qt/qtwebchannel.git
+PackageVersion: 6.12.1
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtwebchannel?library_name=WebChannel#src/webchannel
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtwebchannel-WebChannel?vcs_url=https://code.qt.io/qt/qtwebchannel.git&library_name=WebChannel#src/webchannel
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+CMake target name: WebChannel
+CMake exported target name: Qt6::WebChannel
+Contained in CMake package: Qt6WebChannel
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.12.1:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtwebchannel:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: dc301b9173bd97fbab0c1323e857c52076ada16b
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-qtwebchannel-fd025165a0a2 CONTAINS SPDXRef-Package-qtwebchannel-qt-module-WebChannel-fd025165a0a2
+Relationship: SPDXRef-Package-qtwebchannel-qt-module-WebChannel-fd025165a0a2 DEPENDS_ON DocumentRef-qtbase-6e457b2c7c54:SPDXRef-Package-qtbase-qt-module-Core-6e457b2c7c54
+Relationship: SPDXRef-Package-qtwebchannel-qt-module-WebChannel-fd025165a0a2 DEPENDS_ON DocumentRef-qtbase-6e457b2c7c54:SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal-6e457b2c7c54
+
+FileName: ./bin/Qt6WebChannel.dll
+SPDXID: SPDXRef-PackagedFile-qt-module-WebChannel-fd025165a0a2
+FileType: BINARY
+FileChecksum: SHA1: 809892ed9a63539365cf60d80b0b58e7bdcdb55b
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtwebchannel-qt-module-WebChannel-fd025165a0a2 CONTAINS SPDXRef-PackagedFile-qt-module-WebChannel-fd025165a0a2
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/C:/q6/b/qtwebchannel/src/webchannel/WebChannel_resource.rc
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtwebchannel/include/QtWebChannel/qtwebchannelexports.h
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/qmetaobjectpublisher.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/qmetaobjectpublisher_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/qwebchannel.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/qwebchannel.h
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/qwebchannel_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/qwebchannelabstracttransport.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/qwebchannelabstracttransport.h
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/signalhandler_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/qwebchannelglobal.h
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/qwebchannel.js
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtwebchannel/src/webchannel/.qt/rcc/qrc_resources.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/doc/qtwebchannel.qdocconf
+
+FileName: ./lib/libQt6WebChannel.a
+SPDXID: SPDXRef-PackagedFile-qt-module-WebChannel-ImportLibrary-fd025165a0a2
+FileType: BINARY
+FileChecksum: SHA1: 930519ee4407f5bf9f7ae86eee3e3918b85ecf28
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtwebchannel-qt-module-WebChannel-fd025165a0a2 CONTAINS SPDXRef-PackagedFile-qt-module-WebChannel-ImportLibrary-fd025165a0a2
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-ImportLibrary-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/C:/q6/b/qtwebchannel/src/webchannel/WebChannel_resource.rc
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-ImportLibrary-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtwebchannel/include/QtWebChannel/qtwebchannelexports.h
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-ImportLibrary-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/qmetaobjectpublisher.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-ImportLibrary-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/qmetaobjectpublisher_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-ImportLibrary-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/qwebchannel.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-ImportLibrary-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/qwebchannel.h
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-ImportLibrary-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/qwebchannel_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-ImportLibrary-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/qwebchannelabstracttransport.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-ImportLibrary-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/qwebchannelabstracttransport.h
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-ImportLibrary-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/signalhandler_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-ImportLibrary-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/qwebchannelglobal.h
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-ImportLibrary-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/qwebchannel.js
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-ImportLibrary-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtwebchannel/src/webchannel/.qt/rcc/qrc_resources.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-WebChannel-ImportLibrary-fd025165a0a2 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtwebchannel/src/webchannel/doc/qtwebchannel.qdocconf
+
+PackageName: CMake
+SPDXID: SPDXRef-Package-qtwebchannel-system-build-tool-CMake-fd025165a0a2
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 3.29.0
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtwebchannelSbomBuildToolCMake
+</text>
+FilesAnalyzed: false
+
+
+PackageName: CMake generator Ninja
+SPDXID: SPDXRef-Package-qtwebchannel-system-build-tool-CMake-generator-Ninja-fd025165a0a2
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 1.11.1
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtwebchannelSbomBuildToolCMakeGenerator
+</text>
+FilesAnalyzed: false
+
+
+PackageName: Compiler GNU
+SPDXID: SPDXRef-Package-qtwebchannel-system-build-tool-Compiler-GNU-fd025165a0a2
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 15.2.0
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PackageSummary: <text>The compiler as identified by CMake, running on 'Windows' (AMD64)</text>
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtwebchannelSbomBuildToolCompiler
+</text>
+FilesAnalyzed: false
+
+
+PackageName: Linker 
+SPDXID: SPDXRef-Package-qtwebchannel-system-build-tool-Linker-fd025165a0a2
+PackageDownloadLocation: NOASSERTION
+PackageVersion: unknown
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtwebchannelSbomBuildToolLinker
+</text>
+FilesAnalyzed: false
+
+
+LicenseID: LicenseRef-Qt-Commercial
+ExtractedText: <text>Licensees holding valid commercial Qt licenses may use this software in
+accordance with the the terms contained in a written agreement between
+you and The Qt Company. Alternatively, the terms and conditions that were
+accepted by the licensee when buying and/or downloading the
+software do apply.
+
+For the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.
+For further information use the contact form at https://www.qt.io/contact-us.
+</text>

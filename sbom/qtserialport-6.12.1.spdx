@@ -1,0 +1,221 @@
+SPDXVersion: SPDX-2.3
+DataLicense: CC0-1.0
+SPDXID: SPDXRef-DOCUMENT
+DocumentName: qtserialport-6.12.1
+DocumentNamespace: https://qt.io/spdxdocs/qtserialport-6.12.1-host-windows-amd64-target-windows-mingw-amd64-2a485b94-5319-57e5-9d70-28ee250200ea
+Creator: Organization: TheQtCompany
+Creator: Tool: Qt Build System
+CreatorComment: <text>This SPDX document was created from CMake 3.29.0, using the qt
+build system from https://code.qt.io/cgit/qt/qtbase.git/tree/cmake/QtPublicSbomHelpers.cmake</text>
+Created: 2026-12-24T14:18:38Z
+ExternalDocumentRef: DocumentRef-qtbase-6e457b2c7c54 https://qt.io/spdxdocs/qtbase-6.12.1-host-windows-amd64-target-windows-mingw-amd64-a7d2047d-73d6-5720-b9ab-41fba3fc1048 SHA1: e9c031cccf9de977d3a24536f6785c758f4ae3f1
+
+PackageName: qtserialport
+SPDXID: SPDXRef-Package-qtserialport-11ae80dbe5a1
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtserialport:6.12.1:*:*:*:*:*:*:*
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtserialport@6.12.1
+PackageVersion: 6.12.1
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtserialport@6.12.1
+PackageSupplier: Organization: TheQtCompany
+PackageDownloadLocation: git://code.qt.io/qt/qtserialport.git
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: Copyright (C) The Qt Company Ltd. and other contributors.
+PackageHomePage: https://qt.io
+PackageComment: <text>Built by CMake 3.29.0 with Release configuration for Windows (AMD64)
+qtserialport was configured with:
+    qt-configure-module <sources>/qtserialport
+</text>
+FilesAnalyzed: false
+BuiltDate: 2026-12-24T14:18:38Z
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-Package-qtserialport-11ae80dbe5a1
+Relationship: SPDXRef-Package-qtserialport-system-build-tool-CMake-11ae80dbe5a1 BUILD_DEPENDENCY_OF SPDXRef-Package-qtserialport-11ae80dbe5a1
+RelationshipComment: <text>SPDXRef-Package-qtserialport-11ae80dbe5a1 is built using CMake version 3.29.0</text>
+Relationship: SPDXRef-Package-qtserialport-system-build-tool-CMake-generator-Ninja-11ae80dbe5a1 BUILD_DEPENDENCY_OF SPDXRef-Package-qtserialport-11ae80dbe5a1
+RelationshipComment: <text>SPDXRef-Package-qtserialport-11ae80dbe5a1 is built using generator CMAKE_GENERATOR: 'Ninja' and CMAKE_MAKE_PROGRAM: 'ninja.exe' version '1.11.1'</text>
+Relationship: SPDXRef-Package-qtserialport-system-build-tool-Compiler-GNU-11ae80dbe5a1 BUILD_DEPENDENCY_OF SPDXRef-Package-qtserialport-11ae80dbe5a1
+RelationshipComment: <text>SPDXRef-Package-qtserialport-11ae80dbe5a1 is built by compiler: 'GNU' version: '15.2.0' frontend variant: 'GNU'</text>
+Relationship: SPDXRef-Package-qtserialport-system-build-tool-Linker-11ae80dbe5a1 BUILD_DEPENDENCY_OF SPDXRef-Package-qtserialport-11ae80dbe5a1
+RelationshipComment: <text>SPDXRef-Package-qtserialport-11ae80dbe5a1 is built by linker '' version '' frontend variant: ''</text>
+
+PackageName: SerialPort
+SPDXID: SPDXRef-Package-qtserialport-qt-module-SerialPort-11ae80dbe5a1
+PackageDownloadLocation: git://code.qt.io/qt/qtserialport.git
+PackageVersion: 6.12.1
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtserialport?library_name=SerialPort#src/serialport
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtserialport-SerialPort?vcs_url=https://code.qt.io/qt/qtserialport.git&library_name=SerialPort#src/serialport
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+CMake target name: SerialPort
+CMake exported target name: Qt6::SerialPort
+Contained in CMake package: Qt6SerialPort
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.12.1:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtserialport:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: de6abce1810b11caab4adf8a33181d2e8ba151be
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-qtserialport-11ae80dbe5a1 CONTAINS SPDXRef-Package-qtserialport-qt-module-SerialPort-11ae80dbe5a1
+Relationship: SPDXRef-Package-qtserialport-qt-module-SerialPort-11ae80dbe5a1 DEPENDS_ON DocumentRef-qtbase-6e457b2c7c54:SPDXRef-Package-qtbase-qt-module-Core-6e457b2c7c54
+Relationship: SPDXRef-Package-qtserialport-qt-module-SerialPort-11ae80dbe5a1 DEPENDS_ON DocumentRef-qtbase-6e457b2c7c54:SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal-6e457b2c7c54
+
+FileName: ./bin/Qt6SerialPort.dll
+SPDXID: SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1
+FileType: BINARY
+FileChecksum: SHA1: 2947245b0399ddbc7ba711549df6470d3a9905cc
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtserialport-qt-module-SerialPort-11ae80dbe5a1 CONTAINS SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/C:/q6/b/qtserialport/src/serialport/SerialPort_resource.rc
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtserialport/include/QtSerialPort/qtserialportexports.h
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qserialport.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qserialport.h
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qserialport_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qserialportglobal.h
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qserialportinfo.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qserialportinfo.h
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qserialportinfo_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/removed_api.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtserialport/src/serialport/qtserialport-config.h
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtserialport/src/serialport/qtserialport-config_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qserialport_win.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qserialportinfo_win.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qwinoverlappedionotifier.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qwinoverlappedionotifier_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/doc/qtserialport.qdocconf
+
+FileName: ./lib/libQt6SerialPort.a
+SPDXID: SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1
+FileType: BINARY
+FileChecksum: SHA1: 4fa94a08bfca9acd99a632e0f72a558f3d174e52
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtserialport-qt-module-SerialPort-11ae80dbe5a1 CONTAINS SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/C:/q6/b/qtserialport/src/serialport/SerialPort_resource.rc
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtserialport/include/QtSerialPort/qtserialportexports.h
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qserialport.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qserialport.h
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qserialport_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qserialportglobal.h
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qserialportinfo.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qserialportinfo.h
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qserialportinfo_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/removed_api.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtserialport/src/serialport/qtserialport-config.h
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtserialport/src/serialport/qtserialport-config_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qserialport_win.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qserialportinfo_win.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qwinoverlappedionotifier.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/qwinoverlappedionotifier_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-SerialPort-ImportLibrary-11ae80dbe5a1 GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtserialport/src/serialport/doc/qtserialport.qdocconf
+
+PackageName: CMake
+SPDXID: SPDXRef-Package-qtserialport-system-build-tool-CMake-11ae80dbe5a1
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 3.29.0
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtserialportSbomBuildToolCMake
+</text>
+FilesAnalyzed: false
+
+
+PackageName: CMake generator Ninja
+SPDXID: SPDXRef-Package-qtserialport-system-build-tool-CMake-generator-Ninja-11ae80dbe5a1
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 1.11.1
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtserialportSbomBuildToolCMakeGenerator
+</text>
+FilesAnalyzed: false
+
+
+PackageName: Compiler GNU
+SPDXID: SPDXRef-Package-qtserialport-system-build-tool-Compiler-GNU-11ae80dbe5a1
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 15.2.0
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PackageSummary: <text>The compiler as identified by CMake, running on 'Windows' (AMD64)</text>
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtserialportSbomBuildToolCompiler
+</text>
+FilesAnalyzed: false
+
+
+PackageName: Linker 
+SPDXID: SPDXRef-Package-qtserialport-system-build-tool-Linker-11ae80dbe5a1
+PackageDownloadLocation: NOASSERTION
+PackageVersion: unknown
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtserialportSbomBuildToolLinker
+</text>
+FilesAnalyzed: false
+
+
+LicenseID: LicenseRef-Qt-Commercial
+ExtractedText: <text>Licensees holding valid commercial Qt licenses may use this software in
+accordance with the the terms contained in a written agreement between
+you and The Qt Company. Alternatively, the terms and conditions that were
+accepted by the licensee when buying and/or downloading the
+software do apply.
+
+For the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.
+For further information use the contact form at https://www.qt.io/contact-us.
+</text>

@@ -1,0 +1,517 @@
+SPDXVersion: SPDX-2.3
+DataLicense: CC0-1.0
+SPDXID: SPDXRef-DOCUMENT
+DocumentName: qtsvg-6.12.1
+DocumentNamespace: https://qt.io/spdxdocs/qtsvg-6.12.1-host-windows-amd64-target-windows-mingw-amd64-606b322d-1b26-5355-a539-66b9a0ddd17d
+Creator: Organization: TheQtCompany
+Creator: Tool: Qt Build System
+CreatorComment: <text>This SPDX document was created from CMake 3.29.0, using the qt
+build system from https://code.qt.io/cgit/qt/qtbase.git/tree/cmake/QtPublicSbomHelpers.cmake</text>
+Created: 2026-12-24T14:17:06Z
+ExternalDocumentRef: DocumentRef-qtbase-6e457b2c7c54 https://qt.io/spdxdocs/qtbase-6.12.1-host-windows-amd64-target-windows-mingw-amd64-a7d2047d-73d6-5720-b9ab-41fba3fc1048 SHA1: e9c031cccf9de977d3a24536f6785c758f4ae3f1
+
+PackageName: qtsvg
+SPDXID: SPDXRef-Package-qtsvg-af523b46dbcc
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtsvg:6.12.1:*:*:*:*:*:*:*
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtsvg@6.12.1
+PackageVersion: 6.12.1
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtsvg@6.12.1
+PackageSupplier: Organization: TheQtCompany
+PackageDownloadLocation: git://code.qt.io/qt/qtsvg.git
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: Copyright (C) The Qt Company Ltd. and other contributors.
+PackageHomePage: https://qt.io
+PackageComment: <text>Built by CMake 3.29.0 with Release configuration for Windows (AMD64)
+qtsvg was configured with:
+    qt-configure-module <sources>/qtsvg
+</text>
+FilesAnalyzed: false
+BuiltDate: 2026-12-24T14:17:06Z
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-Package-qtsvg-af523b46dbcc
+Relationship: SPDXRef-Package-qtsvg-system-build-tool-CMake-af523b46dbcc BUILD_DEPENDENCY_OF SPDXRef-Package-qtsvg-af523b46dbcc
+RelationshipComment: <text>SPDXRef-Package-qtsvg-af523b46dbcc is built using CMake version 3.29.0</text>
+Relationship: SPDXRef-Package-qtsvg-system-build-tool-CMake-generator-Ninja-af523b46dbcc BUILD_DEPENDENCY_OF SPDXRef-Package-qtsvg-af523b46dbcc
+RelationshipComment: <text>SPDXRef-Package-qtsvg-af523b46dbcc is built using generator CMAKE_GENERATOR: 'Ninja' and CMAKE_MAKE_PROGRAM: 'ninja.exe' version '1.11.1'</text>
+Relationship: SPDXRef-Package-qtsvg-system-build-tool-Compiler-GNU-af523b46dbcc BUILD_DEPENDENCY_OF SPDXRef-Package-qtsvg-af523b46dbcc
+RelationshipComment: <text>SPDXRef-Package-qtsvg-af523b46dbcc is built by compiler: 'GNU' version: '15.2.0' frontend variant: 'GNU'</text>
+Relationship: SPDXRef-Package-qtsvg-system-build-tool-Linker-af523b46dbcc BUILD_DEPENDENCY_OF SPDXRef-Package-qtsvg-af523b46dbcc
+RelationshipComment: <text>SPDXRef-Package-qtsvg-af523b46dbcc is built by linker '' version '' frontend variant: ''</text>
+
+PackageName: Svg
+SPDXID: SPDXRef-Package-qtsvg-qt-module-Svg-af523b46dbcc
+PackageDownloadLocation: git://code.qt.io/qt/qtsvg.git
+PackageVersion: 6.12.1
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtsvg?library_name=Svg#src/svg
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtsvg-Svg?vcs_url=https://code.qt.io/qt/qtsvg.git&library_name=Svg#src/svg
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+CMake target name: Svg
+CMake exported target name: Qt6::Svg
+Contained in CMake package: Qt6Svg
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.12.1:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtsvg:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: d6de5b5a41fd1a0a66916d5b859c0f93f11093ba
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-qtsvg-af523b46dbcc CONTAINS SPDXRef-Package-qtsvg-qt-module-Svg-af523b46dbcc
+Relationship: SPDXRef-Package-qtsvg-qt-module-Svg-af523b46dbcc DEPENDS_ON DocumentRef-qtbase-6e457b2c7c54:SPDXRef-Package-qtbase-qt-module-Core-6e457b2c7c54
+Relationship: SPDXRef-Package-qtsvg-qt-module-Svg-af523b46dbcc DEPENDS_ON DocumentRef-qtbase-6e457b2c7c54:SPDXRef-Package-qtbase-qt-module-Gui-6e457b2c7c54
+Relationship: SPDXRef-Package-qtsvg-qt-module-Svg-af523b46dbcc DEPENDS_ON DocumentRef-qtbase-6e457b2c7c54:SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal-6e457b2c7c54
+
+FileName: ./bin/Qt6Svg.dll
+SPDXID: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc
+FileType: BINARY
+FileChecksum: SHA1: cfef2a79ba24ce7e98c09f7b57e23930cbecb16c
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtsvg-qt-module-Svg-af523b46dbcc CONTAINS SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/C:/q6/b/qtsvg/src/svg/Svg_resource.rc
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtsvg/include/QtSvg/qtsvgexports.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgfont.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgfont_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvggenerator.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvggenerator.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvggraphics.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvggraphics_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvghandler.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvghandler_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgnode.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgnode_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgrenderer.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgrenderer.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgstructure.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgstructure_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgfilter.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgfilter_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgstyle.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgstyle_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgpaintserver.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgpaintserver_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgdocument.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgdocument_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvganimate.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvganimate_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvghelper_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgutils_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgdebug.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgvisitor.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgvisitor_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qtsvgglobal.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qtsvgglobal_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvganimator.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvganimator_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvgabstractanimation.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvgabstractanimation_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvgeasinginterface.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvgeasinginterface_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvganimatedproperty.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvganimatedproperty_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvgcssanimation.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvgcssanimation_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/css/qsvgcsshandler.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/css/qsvgcsshandler_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/css/qsvgstyleselector.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/css/qsvgstyleselector_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/css/qsvgcssproperties.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/css/qsvgcssproperties_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/css/animation/qsvgcsseasing.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/css/animation/qsvgcsseasing_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/css/util/qsvgcssvalues_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/doc/qtsvg.qdocconf
+
+FileName: ./lib/libQt6Svg.a
+SPDXID: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc
+FileType: BINARY
+FileChecksum: SHA1: 2042ecdd2eb8ddc0c5af4c7555439bc5623c4380
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtsvg-qt-module-Svg-af523b46dbcc CONTAINS SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/C:/q6/b/qtsvg/src/svg/Svg_resource.rc
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtsvg/include/QtSvg/qtsvgexports.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgfont.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgfont_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvggenerator.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvggenerator.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvggraphics.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvggraphics_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvghandler.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvghandler_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgnode.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgnode_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgrenderer.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgrenderer.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgstructure.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgstructure_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgfilter.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgfilter_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgstyle.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgstyle_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgpaintserver.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgpaintserver_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgdocument.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgdocument_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvganimate.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvganimate_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvghelper_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgutils_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgdebug.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgvisitor.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qsvgvisitor_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qtsvgglobal.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/qtsvgglobal_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvganimator.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvganimator_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvgabstractanimation.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvgabstractanimation_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvgeasinginterface.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvgeasinginterface_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvganimatedproperty.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvganimatedproperty_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvgcssanimation.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/animation/qsvgcssanimation_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/css/qsvgcsshandler.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/css/qsvgcsshandler_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/css/qsvgstyleselector.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/css/qsvgstyleselector_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/css/qsvgcssproperties.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/css/qsvgcssproperties_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/css/animation/qsvgcsseasing.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/css/animation/qsvgcsseasing_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/css/util/qsvgcssvalues_p.h
+Relationship: SPDXRef-PackagedFile-qt-module-Svg-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svg/doc/qtsvg.qdocconf
+
+PackageName: QSvgIconPlugin
+SPDXID: SPDXRef-Package-qtsvg-qt-plugin-QSvgIconPlugin-af523b46dbcc
+PackageDownloadLocation: git://code.qt.io/qt/qtsvg.git
+PackageVersion: 6.12.1
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtsvg?library_name=QSvgIconPlugin#src/plugins/iconengines/svgiconengine
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtsvg-QSvgIconPlugin?vcs_url=https://code.qt.io/qt/qtsvg.git&library_name=QSvgIconPlugin#src/plugins/iconengines/svgiconengine
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+CMake target name: QSvgIconPlugin
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.12.1:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtsvg:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: 54e6ae7828e3d043e6ea5a25032a0939b307bb3b
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-qtsvg-af523b46dbcc CONTAINS SPDXRef-Package-qtsvg-qt-plugin-QSvgIconPlugin-af523b46dbcc
+Relationship: SPDXRef-Package-qtsvg-qt-plugin-QSvgIconPlugin-af523b46dbcc DEPENDS_ON DocumentRef-qtbase-6e457b2c7c54:SPDXRef-Package-qtbase-qt-module-Core-6e457b2c7c54
+Relationship: SPDXRef-Package-qtsvg-qt-plugin-QSvgIconPlugin-af523b46dbcc DEPENDS_ON DocumentRef-qtbase-6e457b2c7c54:SPDXRef-Package-qtbase-qt-module-Gui-6e457b2c7c54
+Relationship: SPDXRef-Package-qtsvg-qt-plugin-QSvgIconPlugin-af523b46dbcc DEPENDS_ON DocumentRef-qtbase-6e457b2c7c54:SPDXRef-Package-qtbase-qt-module-PlatformPluginInternal-6e457b2c7c54
+Relationship: SPDXRef-Package-qtsvg-qt-plugin-QSvgIconPlugin-af523b46dbcc DEPENDS_ON SPDXRef-Package-qtsvg-qt-module-Svg-af523b46dbcc
+
+FileName: ./plugins/iconengines/qsvgicon.dll
+SPDXID: SPDXRef-PackagedFile-qt-plugin-QSvgIconPlugin-af523b46dbcc
+FileType: BINARY
+FileChecksum: SHA1: 97af5fb6c27ac2448c18082987ab5de5eb098b7e
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtsvg-qt-plugin-QSvgIconPlugin-af523b46dbcc CONTAINS SPDXRef-PackagedFile-qt-plugin-QSvgIconPlugin-af523b46dbcc
+Relationship: SPDXRef-PackagedFile-qt-plugin-QSvgIconPlugin-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/plugins/iconengines/svgiconengine/main.cpp
+Relationship: SPDXRef-PackagedFile-qt-plugin-QSvgIconPlugin-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/plugins/iconengines/svgiconengine/qsvgiconengine.cpp
+Relationship: SPDXRef-PackagedFile-qt-plugin-QSvgIconPlugin-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/plugins/iconengines/svgiconengine/qsvgiconengine.h
+
+PackageName: QSvgPlugin
+SPDXID: SPDXRef-Package-qtsvg-qt-plugin-QSvgPlugin-af523b46dbcc
+PackageDownloadLocation: git://code.qt.io/qt/qtsvg.git
+PackageVersion: 6.12.1
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtsvg?library_name=QSvgPlugin#src/plugins/imageformats/svg
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtsvg-QSvgPlugin?vcs_url=https://code.qt.io/qt/qtsvg.git&library_name=QSvgPlugin#src/plugins/imageformats/svg
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+CMake target name: QSvgPlugin
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.12.1:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtsvg:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: e6317d6d0fcfffdf9b8b4de42dea290d173db853
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-qtsvg-af523b46dbcc CONTAINS SPDXRef-Package-qtsvg-qt-plugin-QSvgPlugin-af523b46dbcc
+Relationship: SPDXRef-Package-qtsvg-qt-plugin-QSvgPlugin-af523b46dbcc DEPENDS_ON DocumentRef-qtbase-6e457b2c7c54:SPDXRef-Package-qtbase-qt-module-Core-6e457b2c7c54
+Relationship: SPDXRef-Package-qtsvg-qt-plugin-QSvgPlugin-af523b46dbcc DEPENDS_ON DocumentRef-qtbase-6e457b2c7c54:SPDXRef-Package-qtbase-qt-module-Gui-6e457b2c7c54
+Relationship: SPDXRef-Package-qtsvg-qt-plugin-QSvgPlugin-af523b46dbcc DEPENDS_ON DocumentRef-qtbase-6e457b2c7c54:SPDXRef-Package-qtbase-qt-module-PlatformPluginInternal-6e457b2c7c54
+Relationship: SPDXRef-Package-qtsvg-qt-plugin-QSvgPlugin-af523b46dbcc DEPENDS_ON SPDXRef-Package-qtsvg-qt-module-Svg-af523b46dbcc
+
+FileName: ./plugins/imageformats/qsvg.dll
+SPDXID: SPDXRef-PackagedFile-qt-plugin-QSvgPlugin-af523b46dbcc
+FileType: BINARY
+FileChecksum: SHA1: 00f672230798168d4e848863cbe3d882b6e2dc28
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtsvg-qt-plugin-QSvgPlugin-af523b46dbcc CONTAINS SPDXRef-PackagedFile-qt-plugin-QSvgPlugin-af523b46dbcc
+Relationship: SPDXRef-PackagedFile-qt-plugin-QSvgPlugin-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/plugins/imageformats/svg/main.cpp
+Relationship: SPDXRef-PackagedFile-qt-plugin-QSvgPlugin-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/plugins/imageformats/svg/qsvgiohandler.cpp
+Relationship: SPDXRef-PackagedFile-qt-plugin-QSvgPlugin-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/plugins/imageformats/svg/qsvgiohandler.h
+
+PackageName: SvgWidgets
+SPDXID: SPDXRef-Package-qtsvg-qt-module-SvgWidgets-af523b46dbcc
+PackageDownloadLocation: git://code.qt.io/qt/qtsvg.git
+PackageVersion: 6.12.1
+PackageSupplier: Organization: TheQtCompany
+PackageLicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+PackageLicenseDeclared: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+ExternalRef: PACKAGE-MANAGER purl pkg:github/qt/qtsvg?library_name=SvgWidgets#src/svgwidgets
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/TheQtCompany/qtsvg-SvgWidgets?vcs_url=https://code.qt.io/qt/qtsvg.git&library_name=SvgWidgets#src/svgwidgets
+PackageCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+PrimaryPackagePurpose: LIBRARY
+PackageComment: <text>
+CMake target name: SvgWidgets
+CMake exported target name: Qt6::SvgWidgets
+Contained in CMake package: Qt6SvgWidgets
+</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qt:6.12.1:*:*:*:*:*:*:*
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:qt:qtsvg:6.12.1:*:*:*:*:*:*:*
+PackageVerificationCode: 45af1efaad82501571a304181e11e9d318a09545
+FilesAnalyzed: true
+Relationship: SPDXRef-Package-qtsvg-af523b46dbcc CONTAINS SPDXRef-Package-qtsvg-qt-module-SvgWidgets-af523b46dbcc
+Relationship: SPDXRef-Package-qtsvg-qt-module-SvgWidgets-af523b46dbcc DEPENDS_ON DocumentRef-qtbase-6e457b2c7c54:SPDXRef-Package-qtbase-qt-module-Core-6e457b2c7c54
+Relationship: SPDXRef-Package-qtsvg-qt-module-SvgWidgets-af523b46dbcc DEPENDS_ON DocumentRef-qtbase-6e457b2c7c54:SPDXRef-Package-qtbase-qt-module-Gui-6e457b2c7c54
+Relationship: SPDXRef-Package-qtsvg-qt-module-SvgWidgets-af523b46dbcc DEPENDS_ON DocumentRef-qtbase-6e457b2c7c54:SPDXRef-Package-qtbase-qt-module-Widgets-6e457b2c7c54
+Relationship: SPDXRef-Package-qtsvg-qt-module-SvgWidgets-af523b46dbcc DEPENDS_ON DocumentRef-qtbase-6e457b2c7c54:SPDXRef-Package-qtbase-qt-module-PlatformModuleInternal-6e457b2c7c54
+Relationship: SPDXRef-Package-qtsvg-qt-module-SvgWidgets-af523b46dbcc DEPENDS_ON SPDXRef-Package-qtsvg-qt-module-Svg-af523b46dbcc
+
+FileName: ./bin/Qt6SvgWidgets.dll
+SPDXID: SPDXRef-PackagedFile-qt-module-SvgWidgets-af523b46dbcc
+FileType: BINARY
+FileChecksum: SHA1: 55099e360df80739730d1d7ba3acb4d702590f8c
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtsvg-qt-module-SvgWidgets-af523b46dbcc CONTAINS SPDXRef-PackagedFile-qt-module-SvgWidgets-af523b46dbcc
+Relationship: SPDXRef-PackagedFile-qt-module-SvgWidgets-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svgwidgets/C:/q6/b/qtsvg/src/svgwidgets/SvgWidgets_resource.rc
+Relationship: SPDXRef-PackagedFile-qt-module-SvgWidgets-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtsvg/include/QtSvgWidgets/qtsvgwidgetsexports.h
+Relationship: SPDXRef-PackagedFile-qt-module-SvgWidgets-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svgwidgets/qsvgwidget.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-SvgWidgets-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svgwidgets/qsvgwidget.h
+Relationship: SPDXRef-PackagedFile-qt-module-SvgWidgets-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svgwidgets/qtsvgwidgetsglobal.h
+Relationship: SPDXRef-PackagedFile-qt-module-SvgWidgets-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svgwidgets/qgraphicssvgitem.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-SvgWidgets-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svgwidgets/qgraphicssvgitem.h
+
+FileName: ./lib/libQt6SvgWidgets.a
+SPDXID: SPDXRef-PackagedFile-qt-module-SvgWidgets-ImportLibrary-af523b46dbcc
+FileType: BINARY
+FileChecksum: SHA1: 81615f9a841a6d0999cc77901a084fcd64bdc60b
+LicenseConcluded: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+FileCopyrightText: <text>Copyright (C) The Qt Company Ltd. and other contributors.</text>
+LicenseInfoInFile: NOASSERTION
+Relationship: SPDXRef-Package-qtsvg-qt-module-SvgWidgets-af523b46dbcc CONTAINS SPDXRef-PackagedFile-qt-module-SvgWidgets-ImportLibrary-af523b46dbcc
+Relationship: SPDXRef-PackagedFile-qt-module-SvgWidgets-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svgwidgets/C:/q6/b/qtsvg/src/svgwidgets/SvgWidgets_resource.rc
+Relationship: SPDXRef-PackagedFile-qt-module-SvgWidgets-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /build_dir/qtsvg/include/QtSvgWidgets/qtsvgwidgetsexports.h
+Relationship: SPDXRef-PackagedFile-qt-module-SvgWidgets-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svgwidgets/qsvgwidget.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-SvgWidgets-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svgwidgets/qsvgwidget.h
+Relationship: SPDXRef-PackagedFile-qt-module-SvgWidgets-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svgwidgets/qtsvgwidgetsglobal.h
+Relationship: SPDXRef-PackagedFile-qt-module-SvgWidgets-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svgwidgets/qgraphicssvgitem.cpp
+Relationship: SPDXRef-PackagedFile-qt-module-SvgWidgets-ImportLibrary-af523b46dbcc GENERATED_FROM NOASSERTION
+RelationshipComment: /src_dir/qtsvg/src/svgwidgets/qgraphicssvgitem.h
+
+PackageName: CMake
+SPDXID: SPDXRef-Package-qtsvg-system-build-tool-CMake-af523b46dbcc
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 3.29.0
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtsvgSbomBuildToolCMake
+</text>
+FilesAnalyzed: false
+
+
+PackageName: CMake generator Ninja
+SPDXID: SPDXRef-Package-qtsvg-system-build-tool-CMake-generator-Ninja-af523b46dbcc
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 1.11.1
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtsvgSbomBuildToolCMakeGenerator
+</text>
+FilesAnalyzed: false
+
+
+PackageName: Compiler GNU
+SPDXID: SPDXRef-Package-qtsvg-system-build-tool-Compiler-GNU-af523b46dbcc
+PackageDownloadLocation: NOASSERTION
+PackageVersion: 15.2.0
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PackageSummary: <text>The compiler as identified by CMake, running on 'Windows' (AMD64)</text>
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtsvgSbomBuildToolCompiler
+</text>
+FilesAnalyzed: false
+
+
+PackageName: Linker 
+SPDXID: SPDXRef-Package-qtsvg-system-build-tool-Linker-af523b46dbcc
+PackageDownloadLocation: NOASSERTION
+PackageVersion: unknown
+PackageSupplier: Person: Anonymous
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+PrimaryPackagePurpose: OTHER
+PackageComment: <text>
+CMake target name: qtsvgSbomBuildToolLinker
+</text>
+FilesAnalyzed: false
+
+
+LicenseID: LicenseRef-Qt-Commercial
+ExtractedText: <text>Licensees holding valid commercial Qt licenses may use this software in
+accordance with the the terms contained in a written agreement between
+you and The Qt Company. Alternatively, the terms and conditions that were
+accepted by the licensee when buying and/or downloading the
+software do apply.
+
+For the latest licensing terms and conditions, see https://www.qt.io/terms-conditions.
+For further information use the contact form at https://www.qt.io/contact-us.
+</text>

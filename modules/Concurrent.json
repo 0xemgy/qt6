@@ -1,0 +1,20 @@
+{
+    "schema_version": 3,
+    "name": "Concurrent",
+    "repository": "qtbase",
+    "version": "6.12.1",
+    "platforms": [
+        {
+            "name": "Windows",
+            "version": "10.0.26300",
+            "compiler_id": "GNU",
+            "compiler_version": "15.2.0",
+            "targets": [
+                {
+                    "architecture": "x86_64",
+                    "abi": "x86_64-little_endian-lp64"
+                }
+            ]
+        }
+    ]
+}

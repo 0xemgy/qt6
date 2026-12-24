@@ -1,0 +1,13 @@
+prefix=C:/work/repos/qt6
+exec_prefix=${prefix}
+bindir=${prefix}/bin
+libexecdir=${prefix}/bin
+libdir=${prefix}/lib
+includedir=${prefix}/include
+
+Name: Qt6 SerialBus
+Description: Qt SerialBus module
+Version: 6.12.1
+Libs: -L${libdir} -lQt6SerialBus
+Cflags: -I${includedir}/QtSerialBus -I${includedir} -DQT_SERIALBUS_LIB
+Requires: Qt6Core Qt6Network Qt6SerialPort
